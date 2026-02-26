@@ -44,6 +44,7 @@ The list of available precompiled artifacts is on [release page](https://github.
 
 ```bash
 git clone https://github.com/DataDog/ddtest.git
+# Install go (recommended asdf), install golangci-lint (recommended homebrew)
 cd ddtest && make build
 ```
 
@@ -521,7 +522,7 @@ The `--runtime-tags` option lets you override your local runtime tags to match y
 
 ### Prerequisites
 
-- Go 1.24.5 or later
+- Go 1.26.0 or later
 
 ### Building
 
