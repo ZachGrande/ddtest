@@ -1,6 +1,6 @@
 module github.com/DataDog/ddtest
 
-go 1.24.5
+go 1.26.0
 
 require (
 	github.com/DataDog/dd-trace-go/v2 v2.4.1
